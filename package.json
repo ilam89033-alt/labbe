@@ -4,7 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lab14:task1": "node lab14-task1.js",
+    "lab14:task2": "node lab14-task2.js",
+    "lab14:task3": "node lab14-task3.js",
+    "lab14:task4": "node lab14-task4.js",
+    "lab14:task5": "node lab14-task5.js",
+    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js"
   },
   "keywords": [],
   "author": "",
