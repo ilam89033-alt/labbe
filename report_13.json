@@ -1,0 +1,116 @@
+{
+  "variant": 13,
+  "generatedAt": "2026-12-07 08:19:04",
+  "directory": ".",
+  "filter": {
+    "allowedExtensions": [
+      ".js",
+      ".json",
+      ".txt",
+      ".md"
+    ]
+  },
+  "total": {
+    "files": 66,
+    "directories": 70,
+    "sizeBytes": 6803122,
+    "sizeKB": 6643.67,
+    "sizeMB": 6.49,
+    "sizeFormatted": "6.49 МБ"
+  },
+  "extensions": [
+    {
+      "extension": ".txt",
+      "count": 27,
+      "sizeBytes": 6605064,
+      "sizeKB": 6450.26,
+      "sizeFormatted": "6.30 МБ"
+    },
+    {
+      "extension": ".js",
+      "count": 22,
+      "sizeBytes": 145122,
+      "sizeKB": 141.72,
+      "sizeFormatted": "141.7 КБ"
+    },
+    {
+      "extension": ".json",
+      "count": 11,
+      "sizeBytes": 20168,
+      "sizeKB": 19.7,
+      "sizeFormatted": "19.7 КБ"
+    },
+    {
+      "extension": ".md",
+      "count": 6,
+      "sizeBytes": 32768,
+      "sizeKB": 32,
+      "sizeFormatted": "32.0 КБ"
+    }
+  ],
+  "top5Largest": [
+    {
+      "name": "data_13.txt",
+      "path": "./data_13.txt",
+      "sizeBytes": 2978089,
+      "sizeFormatted": "2.84 МБ"
+    },
+    {
+      "name": "filtered_13.txt",
+      "path": "./filtered_13.txt",
+      "sizeBytes": 1490740,
+      "sizeFormatted": "1.42 МБ"
+    },
+    {
+      "name": "large_notes.txt",
+      "path": "./backup_13/large_notes.txt",
+      "sizeBytes": 1054720,
+      "sizeFormatted": "1.01 МБ"
+    },
+    {
+      "name": "large_notes.txt",
+      "path": "./source_13/large_notes.txt",
+      "sizeBytes": 1054720,
+      "sizeFormatted": "1.01 МБ"
+    },
+    {
+      "name": "lab14-task5.js",
+      "path": "./lab14-task5.js",
+      "sizeBytes": 17483,
+      "sizeFormatted": "17.1 КБ"
+    }
+  ],
+  "top5Smallest": [
+    {
+      "name": "metadata.json",
+      "path": "./.git/cursor/crepe/8f282c97d72ba5d1381c8b61eee536bac286cfc8/metadata.json",
+      "sizeBytes": 30,
+      "sizeFormatted": "30 Б"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_13/src/info.txt",
+      "sizeBytes": 112,
+      "sizeFormatted": "112 Б"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_13/data/input/info.txt",
+      "sizeBytes": 128,
+      "sizeFormatted": "128 Б"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_13/data/results/info.txt",
+      "sizeBytes": 128,
+      "sizeFormatted": "128 Б"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_13/src/utils/info.txt",
+      "sizeBytes": 137,
+      "sizeFormatted": "137 Б"
+    }
+  ],
+  "scanErrors": []
+}
