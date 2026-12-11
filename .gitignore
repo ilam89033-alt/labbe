@@ -1,3 +1,6 @@
 node_modules/
 .env
 .DS_Store
+lab20/certs/
+lab20/tmp/
+lab20/access.log

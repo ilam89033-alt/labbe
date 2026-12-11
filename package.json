@@ -10,7 +10,12 @@
     "lab14:task3": "node lab14-task3.js",
     "lab14:task4": "node lab14-task4.js",
     "lab14:task5": "node lab14-task5.js",
-    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js"
+    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js",
+    "lab20:task1": "node lab20/http-server.js",
+    "lab20:task2": "node lab20/http-headers.js",
+    "lab20:task3": "node lab20/http-body.js",
+    "lab20:task4": "node lab20/http-router.js",
+    "lab20:task5": "node lab20/http-advanced.js"
   },
   "keywords": [],
   "author": "",
