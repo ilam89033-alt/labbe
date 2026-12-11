@@ -1,8 +1,8 @@
 // Общие константы и помощники для лабораторной работы №20 (модуль http).
 
-const GROUP = 'ББМО-01-23';
-// HTTP-заголовки допускают только Latin-1, поэтому в X-Group группа записана транслитом.
-const GROUP_HEADER = 'BBMO-01-23';
+const GROUP = '478';
+// Значение для заголовка X-Group (HTTP-заголовки допускают только Latin-1).
+const GROUP_HEADER = '478';
 const STUDENT = 'Матусевич Илья Михайлович';
 
 function timestamp(date = new Date()) {
