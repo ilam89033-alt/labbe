@@ -10,7 +10,12 @@
     "lab14:task3": "node lab14-task3.js",
     "lab14:task4": "node lab14-task4.js",
     "lab14:task5": "node lab14-task5.js",
-    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js"
+    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js",
+    "lab19:basic": "node lab19/events-basic.js",
+    "lab19:once": "node lab19/events-once.js",
+    "lab19:class": "node lab19/events-class.js",
+    "lab19:advanced": "node lab19/events-advanced.js",
+    "lab19:bus": "node lab19/event-bus.js"
   },
   "keywords": [],
   "author": "",
