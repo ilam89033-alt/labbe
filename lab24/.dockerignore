@@ -1,0 +1,6 @@
+node_modules
+coverage
+screenshots
+logs
+.mongo-data
+.env
