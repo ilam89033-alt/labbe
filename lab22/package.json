@@ -1,0 +1,24 @@
+{
+  "name": "lab22-mysql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №22: подключение к MySQL и работа с БД",
+  "main": "mysql-connect.js",
+  "scripts": {
+    "connect": "node mysql-connect.js",
+    "crud": "node mysql-crud.js",
+    "errors": "node mysql-errors.js",
+    "dao": "node mysql-dao.js",
+    "start": "node service/app.js",
+    "migrate": "node service/migrations/run.js up",
+    "migrate:rollback": "node service/migrations/run.js down",
+    "seed": "node service/seed.js"
+  },
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "koa": "^2.15.4",
+    "koa-bodyparser": "^4.4.1",
+    "mysql2": "^3.12.0"
+  }
+}
