@@ -1,3 +1,8 @@
 node_modules/
 .env
 .DS_Store
+lab21/input.txt
+lab21/output-*.txt
+lab21/students.csv
+lab21/students-timeout.csv
+lab21/errors.log

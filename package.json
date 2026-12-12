@@ -10,7 +10,12 @@
     "lab14:task3": "node lab14-task3.js",
     "lab14:task4": "node lab14-task4.js",
     "lab14:task5": "node lab14-task5.js",
-    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js"
+    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js",
+    "lab21:task1": "node lab21/stream-readable.js",
+    "lab21:task2": "node lab21/stream-writable.js",
+    "lab21:task3": "node lab21/stream-pipe.js",
+    "lab21:task4": "node lab21/stream-transform.js",
+    "lab21:task5": "node lab21/stream-pipeline.js"
   },
   "keywords": [],
   "author": "",
