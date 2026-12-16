@@ -1,4 +1,4 @@
 node_modules/
 .env
 .DS_Store
-lab17/dist/
+lab16/logs/
