@@ -10,7 +10,11 @@
     "lab14:task3": "node lab14-task3.js",
     "lab14:task4": "node lab14-task4.js",
     "lab14:task5": "node lab14-task5.js",
-    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js"
+    "lab14:all": "node lab14-task1.js && node lab14-task2.js && node lab14-task3.js && node lab14-task4.js && node lab14-task5.js",
+    "lab18:task1": "node lab18/os-info.js",
+    "lab18:task2": "node lab18/os-resources.js",
+    "lab18:task3": "node lab18/os-network.js",
+    "lab18:task4": "node lab18/os-monitor.js"
   },
   "keywords": [],
   "author": "",
